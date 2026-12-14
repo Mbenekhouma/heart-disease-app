@@ -1,0 +1,119 @@
+{
+  "num_cols": [
+    "Age",
+    "RestingBP",
+    "Cholesterol",
+    "FastingBS",
+    "MaxHR",
+    "Oldpeak"
+  ],
+  "cat_cols": [
+    "Sex",
+    "ChestPainType",
+    "RestingECG",
+    "ExerciseAngina",
+    "ST_Slope"
+  ],
+  "num_ranges": {
+    "Age": [
+      28.0,
+      77.0
+    ],
+    "RestingBP": [
+      80.0,
+      200.0
+    ],
+    "Cholesterol": [
+      85.0,
+      603.0
+    ],
+    "FastingBS": [
+      0.0,
+      1.0
+    ],
+    "MaxHR": [
+      60.0,
+      202.0
+    ],
+    "Oldpeak": [
+      -2.6,
+      6.2
+    ]
+  },
+  "baseline": {
+    "Age": 54.0,
+    "RestingBP": 130.0,
+    "Cholesterol": 237.0,
+    "FastingBS": 0.0,
+    "MaxHR": 138.0,
+    "Oldpeak": 0.6,
+    "Sex": "M",
+    "ChestPainType": "ASY",
+    "RestingECG": "Normal",
+    "ExerciseAngina": "N",
+    "ST_Slope": "Flat"
+  },
+  "cat_options": {
+    "Sex": [
+      "F",
+      "M"
+    ],
+    "ChestPainType": [
+      "ASY",
+      "ATA",
+      "NAP",
+      "TA"
+    ],
+    "RestingECG": [
+      "LVH",
+      "Normal",
+      "ST"
+    ],
+    "ExerciseAngina": [
+      "N",
+      "Y"
+    ],
+    "ST_Slope": [
+      "Down",
+      "Flat",
+      "Up"
+    ]
+  },
+  "test_report": {
+    "0": {
+      "precision": 0.8372093023255814,
+      "recall": 0.8780487804878049,
+      "f1-score": 0.8571428571428571,
+      "support": 82.0
+    },
+    "1": {
+      "precision": 0.8979591836734694,
+      "recall": 0.8627450980392157,
+      "f1-score": 0.88,
+      "support": 102.0
+    },
+    "accuracy": 0.8695652173913043,
+    "macro avg": {
+      "precision": 0.8675842429995254,
+      "recall": 0.8703969392635102,
+      "f1-score": 0.8685714285714285,
+      "support": 184.0
+    },
+    "weighted avg": {
+      "precision": 0.8708858669858237,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.8698136645962732,
+      "support": 184.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      72,
+      10
+    ],
+    [
+      14,
+      88
+    ]
+  ]
+}
